@@ -1,0 +1,19 @@
+{
+	"geode": "5.11.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "franco.bismuth_advance_ui",
+	"name": "Bismuth Advance Toggle",
+	"developer": "Franco",
+	"settings": {
+		"bismuth-enabled": {
+			"name": "Bismuth",
+			"description": "Reemplaza Smooth Fix y activa el pipeline Bismuth si está disponible.",
+			"type": "bool",
+			"default": false
+		}
+	}
+}
