@@ -1,3 +1,4 @@
+workflow_dispatch: bajo on:
 name: Build Geode Mod
 
 on:
